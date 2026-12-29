@@ -21,3 +21,4 @@ On a phone, touch mode starts automatically. Use **Touch** or **Desktop** to swi
 - Turn **Gentle** on to slice tomatoes without squashing them. Turn it off for carrots.
 - Tap **Left** or **Right** to rotate the knife in 15-degree steps. Tap the angle to reset it.
 - Tap **Tilt off** while holding your phone comfortably to enable tilt. Lean left or right to aim. Tap the angle to recenter. Left and Right return to manual control. If the browser supplies no readings, use the buttons.
+- Tilt forward or backward to lean the blade up to 45 degrees in either direction. Combine this with left/right rotation. The top number shows the turn, the lower number shows the lean when angled. Both lock during a chop.
